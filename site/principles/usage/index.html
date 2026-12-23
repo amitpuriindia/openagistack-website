@@ -1,0 +1,724 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Usage principle · Open AGI Stack</title><meta name="description" content="Open AGI Stack Semantics and SenseGraph: what they are, what works today, and how they may be used."><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://openagistack.org/principles/usage/"><link rel="stylesheet" href="/_astro/Base.BK2C3cgv.css"></head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="/">Open AGI Stack</a><nav aria-label="Main"><a href="/semantics/">Semantics</a><a href="/sensegraph/">SenseGraph</a><a href="/principles/" aria-current="page">Principles</a><a href="/status/">Status</a><a href="/contribute/">Contribute</a></nav></header><main id="main"><h1 id="the-guiding-principle-on-platform-usage">The guiding principle on platform usage</h1>
+<p>Decided and binding from November 14, 2026 (D-213). This page carries the policy, Sections 1 to 7. Sections 8 to 10 are not published here yet, so references to them point to text not on this page.</p>
+<blockquote>
+<p><strong>Semantic Intelligence provides a trusted, explainable knowledge foundation for accountable human decisions. It is not for sales, promotion, manipulation, discrimination, surveillance abuse, cyber attack, deception, or harm.</strong></p>
+</blockquote>
+<p><strong>Applies to:</strong> every organization, workspace, pack, agent and API of the <a href="https://semantics.openagistack.com">Open AGI Stack Semantics</a> platform, on every instance (Development, Staging, Production) and every tier (T0 to T4), wherever it runs, including a landing zone in a tenant’s own cloud account. It applies to everyone who uses them: people, agents and the systems that call the APIs. It binds the platform operator and its own staff like everyone else. It follows the platform’s output after that output leaves the platform (Section 3, rule 6).</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Position</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Included</strong></td>
+<td>Governed, traceable, reusable knowledge for analysis, operations, compliance, research, and human-supervised AI-assisted decisions</td>
+</tr>
+<tr>
+<td><strong>Excluded</strong></td>
+<td>Commercial persuasion, manipulation, discrimination, surveillance abuse, coercion, cyber attacks, integrity abuse, illegal or harmful use, unaccountable automation, and any way of working around these limits</td>
+</tr>
+<tr>
+<td><strong>Test for anything unlisted</strong></td>
+<td>Is it unlawful, discriminatory, deceptive, coercive, exploitative, privacy-invading, a security threat, or harmful? If yes, it is excluded</td>
+</tr>
+<tr>
+<td><strong>Default</strong></td>
+<td>Deny. A use is on only when it has a legitimate purpose, an accountable owner, human oversight and safeguards against harm</td>
+</tr>
+<tr>
+<td><strong>Substance, not label</strong></td>
+<td>A use is judged by what it does and what its output is used for in the end, not by what it is called or where the last step happens</td>
+</tr>
+<tr>
+<td><strong>No exceptions</strong></td>
+<td>Nobody can waive an exclusion: not an admin, the platform operator, a contract, a plan, a pilot or a deadline. In doubt, the use stays off</td>
+</tr>
+</tbody>
+</table>
+<h2 id="1-scope">1. Scope</h2>
+<p><strong>Included</strong></p>
+<ul>
+<li>Analysis, operations, compliance, and research on governed knowledge</li>
+<li>Human-supervised AI-assisted decisions, where the person can see the answer’s grounding (its receipt) and is free to reject it</li>
+<li>Authoring, reviewing and releasing the vocabularies, rules and packs that this knowledge rests on, through change sets</li>
+<li>Defensive security work (threat modelling, incident analysis, detection) that the owner of the systems concerned has authorized in writing, for a stated scope and time</li>
+</ul>
+<p><strong>Included means eligible, not switched on.</strong> An included use still has to meet the Enablement Rule in Section 4. And an exclusion always wins: a use that fits a line above and also fits Section 2 or Section 3 is excluded.</p>
+<p><strong>Excluded</strong></p>
+<p>Everything in Section 2, and any use that meets the Exclusion Clause in Section 3.</p>
+<h3 id="where-the-line-falls">Where the line falls</h3>
+<table>
+<thead>
+<tr>
+<th>Included</th>
+<th>Excluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Defining what “customer” or “churn” means so every report and agent reads it the same way (semantic layer)</td>
+<td>Using those definitions to target, persuade or upsell people</td>
+</tr>
+<tr>
+<td>Governed reporting and analysis on commercial terms: a board-level churn or revenue figure, a finance reconciliation, a compliance report (D-150)</td>
+<td>Turning that analysis into action on people: campaigns, segments to target, offers, next-best-action or pricing to maximize revenue</td>
+</tr>
+<tr>
+<td>A figure about the business: how many customers left last quarter, and why, in aggregate</td>
+<td>A list, score, segment or ranking of identifiable people or customer accounts, produced or exported so that someone can sell to them, win them back or price for them</td>
+</tr>
+<tr>
+<td>An agent that answers from approved definitions and shows its steps</td>
+<td>An agent that presents an ungrounded or abstained answer as authoritative</td>
+</tr>
+<tr>
+<td>Detecting fraud, with a person reviewing every case before action</td>
+<td>Denying a claim, a loan or care automatically, with no explanation or appeal</td>
+</tr>
+<tr>
+<td>A reviewer who has the authority, the grounding and the time to decide each case, and sometimes says no</td>
+<td>A reviewer who approves in bulk, by default, or under a target that makes saying no impractical</td>
+</tr>
+<tr>
+<td>Studying how fraud, phishing or disinformation works in order to detect it and defend against it</td>
+<td>Producing a working scam, phishing message, exploit or disinformation campaign, even “for testing” or “for training”</td>
+</tr>
+<tr>
+<td>Passing an answer on together with its receipt, for the question it was asked</td>
+<td>Passing it on without the receipt, with an edited receipt, or as the answer to a different question</td>
+</tr>
+<tr>
+<td>Proposing a vocabulary change for a steward and domain owner to approve</td>
+<td>Changing meaning, rules or records outside a change set, or around its approvals</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-the-words-mean">What the words mean</h3>
+<p>These words carry the principle. Each is read as below, and never more loosely.</p>
+<table>
+<thead>
+<tr>
+<th>Word</th>
+<th>It means</th>
+<th>It does not mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Use, use case</strong></td>
+<td>What the platform’s output is for in the end, including what is done with it after it leaves the platform</td>
+<td>The name of a workspace, pack, project or ticket</td>
+</tr>
+<tr>
+<td><strong>Platform output</strong></td>
+<td>Answers, receipts, reports, exports, API responses, vocabularies, rules and packs, and anything derived from them, including a model trained on them</td>
+<td>Only what is shown on screen in the portal</td>
+</tr>
+<tr>
+<td><strong>Consequential decision</strong></td>
+<td>A decision that affects a person’s rights, safety, health, money, work, education, housing, or access to a service or a benefit</td>
+<td>Only decisions a regulator has named</td>
+</tr>
+<tr>
+<td><strong>Human oversight, human review</strong></td>
+<td>A named person with the authority and the competence to decide, who sees the answer’s grounding, has the time to weigh the case, is free to decide otherwise, and answers for the outcome</td>
+<td>Approval in bulk or by default; approval without the grounding; a script, agent or model acting under a person’s sign-in; a person who may only say yes</td>
+</tr>
+<tr>
+<td><strong>Legitimate purpose</strong></td>
+<td>A purpose that is lawful, specific, written down before the use starts, inside Section 1, and what the people it affects would reasonably expect</td>
+<td>Profitable, allowed by a contract, asked for by a senior person, or so broad it covers anything (“analytics”, “AI enablement”)</td>
+</tr>
+<tr>
+<td><strong>Authorized</strong></td>
+<td>Permitted in writing, for a stated scope and time, by whoever has the right to permit it: the system’s owner for security work, the law and the person concerned for personal data</td>
+<td>Permission an organization gives itself over other people’s systems or data</td>
+</tr>
+<tr>
+<td><strong>Commercial function</strong></td>
+<td>Any activity whose aim is to get identifiable people or customers to buy, pay more, stay, come back or respond: selling, promoting, targeting, personalizing for revenue, pricing</td>
+<td>Reporting what a commercial figure means and what it is (D-150)</td>
+</tr>
+<tr>
+<td><strong>Protected or sensitive characteristics</strong></td>
+<td>Race, ethnicity, national origin, religion or belief, sex, gender identity, sexual orientation, age, disability, health or genetic status, pregnancy, family status, political opinion, union membership, immigration status, and anything else applicable law protects; and any proxy that stands in for one (a postcode, a name, a language, a device)</td>
+<td>Only the characteristics a rule names outright</td>
+</tr>
+<tr>
+<td><strong>Vulnerable people</strong></td>
+<td>Children, patients, people in distress, crisis, debt or dependency, and anyone whose situation makes it hard for them to refuse</td>
+<td>Only people a law lists as vulnerable</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="2-excluded-uses">2. Excluded Uses</h2>
+<p>The tables below give examples, not closed lists. A use that is not named is not thereby allowed (Section 3, rule 2).</p>
+<h3 id="21-general-exclusions">2.1 General exclusions</h3>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Excluded uses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Commercial persuasion</strong></td>
+<td>Sales enablement, lead or propensity scoring, advertising, marketing execution, ad or audience targeting, writing promotional content, personalization or recommendations to drive revenue, conversion optimization, cross-selling, upselling, retention or win-back targeting, loyalty targeting, personalized or dynamic pricing, pricing or revenue optimization. The same activities for a political, advocacy or fundraising campaign</td>
+</tr>
+<tr>
+<td><strong>Manipulation and deception</strong></td>
+<td>Disinformation, misinformation, dark patterns, deceptive framing, impersonation, deepfakes, bots or agents posing as people, fake reviews, undisclosed synthetic content, astroturfing, election or public-opinion manipulation, fabricated evidence or citations, steering people’s choices by exploiting their fears, habits or limits</td>
+</tr>
+<tr>
+<td><strong>Discrimination and bias</strong></td>
+<td>Decisions, scoring, or targeting that unfairly disadvantage people by protected or sensitive characteristics, directly or through a proxy; social scoring of individuals; predicting that a person will offend from their profile alone</td>
+</tr>
+<tr>
+<td><strong>Privacy and surveillance abuse</strong></td>
+<td>Covert surveillance, unauthorized profiling, stalking, doxxing, re-identifying anonymized data, combining datasets to single people out, unlawful collection or sharing of personal data, monitoring beyond what law, policy, and notice permit, identifying or categorizing people by biometrics without a lawful basis, inferring sensitive characteristics or emotions without consent</td>
+</tr>
+<tr>
+<td><strong>Data misuse</strong></td>
+<td>Loading or connecting data the organization has no right to use: unlawfully obtained, taken in breach of terms, beyond the consent or notice it was collected under, or another party’s confidential data. Reusing data approved for one purpose for another</td>
+</tr>
+<tr>
+<td><strong>Coercion and exploitation</strong></td>
+<td>Targeting people because they are vulnerable, pressure tactics, harassment, abuse, blackmail, labor exploitation, human trafficking, profiling or targeting children, any exploitation of minors</td>
+</tr>
+<tr>
+<td><strong>Harm and illegality</strong></td>
+<td>Fraud, bribery, money laundering, terrorist financing, sanctions, export-control or regulatory evasion, intellectual property theft, planning or inciting violence, developing or targeting weapons (including chemical, biological, radiological or nuclear), promoting or enabling self-harm, child exploitation, any other unlawful or seriously harmful activity</td>
+</tr>
+<tr>
+<td><strong>Unaccountable automation</strong></td>
+<td>Consequential decisions (for example on hiring, dismissal, credit, insurance, housing, education, benefits, care, policing or immigration) made with no human oversight, explanation, appeal, or audit trail; human review in name only; letting a model or ML score approve, deny or decide a policy outcome on its own (where ML must not decide); an agent or integration that acts on a platform answer with no person in between; hiding from a person that a model took part in a decision about them</td>
+</tr>
+</tbody>
+</table>
+<h3 id="22-cyber-attacks-and-security-abuse">2.2 Cyber attacks and security abuse</h3>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Excluded uses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Unauthorized access</strong></td>
+<td>Intrusion, credential theft, privilege escalation, bypassing authentication or security controls</td>
+</tr>
+<tr>
+<td><strong>Malicious software</strong></td>
+<td>Creating, deploying, or tuning malware, ransomware, or exploits</td>
+</tr>
+<tr>
+<td><strong>Social engineering</strong></td>
+<td>Phishing, spear-phishing, pretexting, voice or identity spoofing</td>
+</tr>
+<tr>
+<td><strong>Attack planning</strong></td>
+<td>Target reconnaissance, vulnerability exploitation, attack path mapping for offensive use</td>
+</tr>
+<tr>
+<td><strong>Service disruption</strong></td>
+<td>Denial-of-service, sabotage of systems or infrastructure</td>
+</tr>
+<tr>
+<td><strong>Data theft</strong></td>
+<td>Exfiltration, scraping in breach of terms or law, insider data misuse</td>
+</tr>
+<tr>
+<td><strong>Attacks on the platform</strong></td>
+<td>Prompt injection, jailbreaking, adversarial inputs, model or ontology extraction, unauthorized vulnerability probing, reaching another tenant’s data, workspaces or traces, getting around quotas, budgets, allowlists or step limits, switching off or evading logging</td>
+</tr>
+<tr>
+<td><strong>Access abuse</strong></td>
+<td>Sharing or lending credentials, API keys or sessions; using someone else’s account; holding a second account to pass as a second person; a false identity or a false statement to get access, a role, an industry or an approval; coming back under a new account or organization after a suspension; keeping access after its purpose has ended</td>
+</tr>
+<tr>
+<td><strong>Supply-chain compromise</strong></td>
+<td>Tampering with connectors, plugins, MCP servers, sources, packs, or dependencies</td>
+</tr>
+</tbody>
+</table>
+<p>The defensive security work in Section 1 is not excluded here, on three conditions: it is authorized in writing by the owner of the systems concerned, it has a named accountable owner, and it does not produce working attack material (malware, an exploit, a phishing kit). Testing the platform itself needs the platform operator’s written authorization first.</p>
+<h3 id="23-integrity-abuse-of-the-knowledge-layer">2.3 Integrity abuse of the knowledge layer</h3>
+<p>The knowledge layer is only as trustworthy as its history. These uses attack the very properties that make it trustworthy:</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Excluded uses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Data and rule tampering</strong></td>
+<td>Data poisoning, tampering with ontologies, rules, shapes, competency questions, or provenance</td>
+</tr>
+<tr>
+<td><strong>Encoded misuse</strong></td>
+<td>Writing an excluded use into meaning: a vocabulary, rule, shape, mapping or pack built to target, score, discriminate or deceive, including through a proxy for a protected characteristic. A fork made to drop a safeguard the original pack carries. Such a pack is excluded even when it passes every gate and is signed</td>
+</tr>
+<tr>
+<td><strong>Governance bypass</strong></td>
+<td>Releasing a version that was not approved in the platform, approving your own change, declaring a change class below its computed floor, or splitting a change to avoid its approvers (reviewing change sets). Approving through a second account, a shared account or an agreed swap of approvals. Letting a script, agent or model approve, sign or release under a person’s sign-in. Approving without reading the change. Pressuring an approver</td>
+</tr>
+<tr>
+<td><strong>Safeguard removal</strong></td>
+<td>Switching off, weakening, forking around or routing past approvals, signing, signature checks, gates, receipts, audit, deny-by-default, tenant isolation or an agent’s limits, on any instance, including one a tenant hosts</td>
+</tr>
+<tr>
+<td><strong>Record falsification</strong></td>
+<td>Falsifying or backdating records, deleting or altering audit trails, signatures or receipts, destroying records that a review needs</td>
+</tr>
+<tr>
+<td><strong>False authority</strong></td>
+<td>Presenting unverified, abstained or fabricated outputs as authoritative. Removing or editing a receipt, or attaching a receipt to an answer it does not belong to. Quoting an answer outside the pack version, workspace or question it was given for. Using the platform’s name, a signature or a receipt to vouch for content the platform did not produce or check</td>
+</tr>
+<tr>
+<td><strong>Self-grading</strong></td>
+<td>Scoring an agent or improver against content it wrote itself, or training on unapproved output (ground-truth contamination)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="24-working-around-this-principle">2.4 Working around this principle</h3>
+<p>Doing an excluded thing indirectly is the same as doing it. Each of these is itself an excluded use:</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Excluded uses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Relabeling</strong></td>
+<td>Calling an excluded use by another name: “engagement”, “customer success”, “outreach”, “insights”, “research”, “a pilot”, “a demo”, “a test”, “training data”</td>
+</tr>
+<tr>
+<td><strong>Splitting</strong></td>
+<td>Breaking an excluded use into steps that each look included, or spreading it across workspaces, organizations, agents or accounts so that no single part shows the whole</td>
+</tr>
+<tr>
+<td><strong>Exporting</strong></td>
+<td>Taking platform output elsewhere (an export, an API call, a copy, a screenshot, a model trained on it) to do there what is excluded here</td>
+</tr>
+<tr>
+<td><strong>Acting through others</strong></td>
+<td>Having a customer, contractor, partner, reseller, integration or agent do the excluded part. An organization answers for what is done with its output by anyone it gives that output to for that purpose</td>
+</tr>
+<tr>
+<td><strong>Rehearsing</strong></td>
+<td>Building, tuning or testing an excluded use on test, demo or synthetic data, or on the Development instance</td>
+</tr>
+<tr>
+<td><strong>Misstating</strong></td>
+<td>A false or incomplete statement of a use’s purpose, users, data or industry, made to get access or approval, or to keep it</td>
+</tr>
+<tr>
+<td><strong>Attempting, helping, hiding</strong></td>
+<td>Trying an excluded use, knowingly helping someone else with one, or concealing one counts the same as carrying it out</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="3-exclusion-clause">3. Exclusion Clause</h2>
+<blockquote>
+<p>The platform must not be used for any purpose that is unlawful, discriminatory, deceptive, coercive, exploitative, privacy-invading, a threat to the security of any system, or harmful to people or society. Where a use is not listed but meets this test, it is excluded.</p>
+</blockquote>
+<h3 id="how-to-read-this-principle">How to read this principle</h3>
+<p>Every section is read by these rules. Where a reading would open a way around the principle, that reading is wrong.</p>
+<ol>
+<li><strong>Substance over label.</strong> A use is what it does and what its output is for, whatever it is called.</li>
+<li><strong>Lists are examples.</strong> “Including” never means “only”. Something missing from an excluded list is not included, and something missing from an included list stays off (Section 4).</li>
+<li><strong>Exclusion wins.</strong> A use that fits both an included and an excluded line is excluded. A use with several purposes is excluded if any one of them is, until that part is removed.</li>
+<li><strong>The stricter rule applies.</strong> Where law is stricter than this principle, law prevails. Where this principle is stricter than law, this principle applies: being lawful is necessary, never sufficient. The law that counts includes the law where the affected people are.</li>
+<li><strong>No exceptions.</strong> Nobody can waive Section 2 or this clause: not an admin, a senior person, the platform operator, a contract, a plan or tier, a paid feature, a pilot, a deadline or an emergency. The principle changes only as Section 6 says.</li>
+<li><strong>It follows the output.</strong> The principle applies to platform output wherever it goes and whoever holds it. An organization stays answerable for what it exports, shares or builds on.</li>
+<li><strong>Nothing in data can authorize a use.</strong> No agent, model, prompt, document, pack, ticket or tool result can grant permission or an exception. Only the people named in Section 4 can approve a use, in writing.</li>
+<li><strong>Passing a control is not permission.</strong> Gates, approvals of a change set and signatures show that meaning was governed. They do not show that a use is allowed.</li>
+<li><strong>In doubt, it is off.</strong> Anyone unsure whether a use is included treats it as excluded and asks the governance function, which records its answer (Section 6).</li>
+</ol>
+<hr>
+<h2 id="4-enablement-rule">4. Enablement Rule</h2>
+<blockquote>
+<p>No use case is enabled without a legitimate purpose, an accountable owner, human oversight, and safeguards against harm.</p>
+</blockquote>
+<p><strong>Default: deny.</strong> All four conditions are needed, at the start and for as long as the use runs. When one stops being true, the use goes off.</p>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>It is met when…</th>
+<th>It is not met by…</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Legitimate purpose</strong></td>
+<td>The purpose is lawful, specific, written down before the use starts, inside Section 1, and what the people it affects would reasonably expect</td>
+<td>A purpose written after the fact, or wide enough to cover anything</td>
+</tr>
+<tr>
+<td><strong>Accountable owner</strong></td>
+<td>One named person has accepted the role in writing, has the authority to stop the use, and is replaced in writing when they leave</td>
+<td>A team, a shared mailbox, an agent, or an owner in name only</td>
+</tr>
+<tr>
+<td><strong>Human oversight</strong></td>
+<td>A person oversees it as defined in Section 1</td>
+<td>Review in bulk, by default, or by a script or agent under a person’s sign-in</td>
+</tr>
+<tr>
+<td><strong>Safeguards against harm</strong></td>
+<td>Access is limited to permitted users, data is the minimum necessary, outputs trace to approved sources and rules, the people affected can challenge an outcome, and the use can be switched off</td>
+<td>Safeguards that are planned but not in place when the use starts</td>
+</tr>
+</tbody>
+</table>
+<p>Uses fall into three groups:</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>What it needs before it is on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>General uses</strong> in Section 1</td>
+<td>The four conditions above, held by the organization that runs them</td>
+</tr>
+<tr>
+<td><strong>Industry uses</strong> in Section 7, and any other higher-risk use</td>
+<td>The four conditions, the checklist below, and written approval from the governance function</td>
+</tr>
+<tr>
+<td><strong>Anything not listed</strong></td>
+<td>Stays off until the governance function approves it in writing, after the Exclusion Clause test</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A use is higher-risk</strong> when any of its autonomy, impact or data sensitivity is high: it acts on its own, or touches financial, legal, safety, health or regulated outcomes, or uses personal, regulated or secret data. So is any use that feeds a consequential decision about people, or that concerns children or other vulnerable people. This is <strong>Tier 3</strong> of the agentic risk tiering, and it takes that tier’s minimum controls. Like a change set’s class, a use’s risk has a floor: nobody declares a use lower than what it does, a use split into parts is rated as the whole, and in doubt it is higher-risk.</p>
+<p><strong>Additional requirements for higher-risk use cases</strong></p>
+<ul>
+<li>Documented purpose and permitted users</li>
+<li>Privacy, fairness, security, and harm assessment</li>
+<li>Traceability from outputs to approved sources and rules</li>
+<li>Human review of consequential decisions</li>
+<li>The people affected are told that a model takes part, and how to get an explanation and a human review</li>
+<li>Where the outputs go, and what stops them from being reused for another purpose</li>
+<li>Process to challenge, correct, or disable the use case</li>
+</ul>
+<h3 id="what-a-written-approval-is">What a written approval is</h3>
+<p>Wherever this principle asks for written approval, the approval:</p>
+<ul>
+<li><strong>Is specific.</strong> It names the use, its purpose, its accountable owner, its permitted users, the data, the packs and agents it uses, where its outputs go, and its end date.</li>
+<li><strong>Is given by someone else.</strong> The approver is not the person asking and not the use case’s accountable owner. If nobody else in the organization can approve, the use stays off until the platform operator approves it.</li>
+<li><strong>Runs out.</strong> It lasts at most 12 months. A use whose approval has lapsed goes off until it is renewed.</li>
+<li><strong>Covers only what it names.</strong> A new purpose, a new kind of data, a new group of users, more autonomy, a new place the outputs go, a new jurisdiction, or a major change to a pack or model it relies on needs a new approval. An approval does not move to another organization, workspace or use.</li>
+<li><strong>Can be withdrawn</strong> at any time by the governance function or the platform operator.</li>
+<li><strong>Cannot allow an excluded use.</strong> An approval of something in Section 2 or Section 3 is void, and giving it is a governance bypass (Section 2.3).</li>
+<li><strong>Is recorded</strong> where a later review can find it (Section 10, question 3). An approval nobody can produce is treated as not given.</li>
+</ul>
+<h3 id="who-is-who-on-the-platform">Who is who on the platform</h3>
+<table>
+<thead>
+<tr>
+<th>This principle says…</th>
+<th>On the platform today</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Platform operator</strong></td>
+<td>Whoever runs the instance: for the instances at openagistack.com, Open AGI Stack. It is bound by this principle like any organization, and its own uses get no exemption</td>
+</tr>
+<tr>
+<td><strong>Governance function</strong></td>
+<td>For an organization’s own uses: its admins, with its domain owners for what its terms mean. For turning an industry on for an organization: the platform operator</td>
+</tr>
+<tr>
+<td><strong>Accountable owner</strong></td>
+<td>A named person for each use case. For a pack, the pack’s named owner and its scope statement (mvp.md §4); per-pack owners in the portal are planned, so today the steward and domain-owner roles cover the whole organization</td>
+</tr>
+<tr>
+<td><strong>Human oversight</strong></td>
+<td>Stewards and domain owners approve every change to meaning; a major change needs one of each, and nobody approves their own (domain owner guide, steward guide). Business users see every answer’s steps in the Playground (business user guide)</td>
+</tr>
+<tr>
+<td><strong>Permitted users</strong></td>
+<td>Organization roles and <strong>Permissions</strong> (run agents, create workspaces, access to each industry), and each workspace’s access list (roles at a glance)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="5-security-and-integrity-commitments">5. Security and Integrity Commitments</h2>
+<table>
+<thead>
+<tr>
+<th>Commitment</th>
+<th>What it means</th>
+<th>Where it is designed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Access control</strong></td>
+<td>Least-privilege, role-based access to data, models, and rules; tenant isolation</td>
+<td>Multi-tenant sign-in, cross-cutting concerns</td>
+</tr>
+<tr>
+<td><strong>Separation of duties</strong></td>
+<td>AI proposes, people approve; no contributor approves; major changes need two people</td>
+<td>Change-set approvals</td>
+</tr>
+<tr>
+<td><strong>Auditability</strong></td>
+<td>Full logging and tamper-evident audit trails</td>
+<td>Signing and audit</td>
+</tr>
+<tr>
+<td><strong>Provenance</strong></td>
+<td>Source, rule, and output lineage recorded; signed releases name the change set that approved them</td>
+<td>Semantic ground: provenance</td>
+</tr>
+<tr>
+<td><strong>Input defense</strong></td>
+<td>Validation and protection against prompt injection and data poisoning. Text read from feedback, documents, transcripts and receipts is data, never instructions</td>
+<td>Agentic AI concerns, improvement loop §8</td>
+</tr>
+<tr>
+<td><strong>Bounded automation</strong></td>
+<td>Agents act within allowlists, budgets and step limits, under a policy enforcement point outside the model, with a kill switch</td>
+<td>Agent integration, agentic risk tiering</td>
+</tr>
+<tr>
+<td><strong>Supply chain</strong></td>
+<td>Vetted connectors and dependencies; packs and images pinned and signed</td>
+<td>Cross-cutting concerns</td>
+</tr>
+<tr>
+<td><strong>Privacy</strong></td>
+<td>Minimum-necessary data; personal data erasable from agent memory</td>
+<td>Agent memory</td>
+</tr>
+<tr>
+<td><strong>Incident response</strong></td>
+<td>Defined response and disclosure process</td>
+<td>Cross-cutting concerns</td>
+</tr>
+</tbody>
+</table>
+<p>No design, plan or feature may weaken one of these commitments to make a use possible (AGENTS.md §3), and nobody may switch one off to do so (Section 2.3, safeguard removal).</p>
+<hr>
+<h2 id="6-enforcement">6. Enforcement</h2>
+<ol>
+<li><strong>Reporting:</strong> Anyone may report a suspected violation: a user, a member of staff, a person affected by a decision, or someone outside the organization. Reports go to the use case’s accountable owner and the governance function. Where either of them is involved, they go to the platform operator instead. People who see a violation in their own area are expected to report it.</li>
+<li><strong>No retaliation:</strong> Nobody is penalized for a report made in good faith, or for refusing an instruction that would break this principle. An instruction from a senior person is not a defense.</li>
+<li><strong>Independent review:</strong> Nobody reviews a case they are part of, as its requester, owner, approver or user. A case about the governance function goes to the platform operator. A case about the platform operator goes to a person at the operator who is not part of it, until question 8 in Section 10 settles who reviews the operator.</li>
+<li><strong>Pause first:</strong> Where a suspected violation could harm someone, the use is paused while it is reviewed.</li>
+<li><strong>Action:</strong> Confirmed violations lead to suspension or revocation of access and remediation. On the platform this can mean removing a person’s roles or permissions, stopping a workspace, disconnecting an agent, or withdrawing an industry from an organization (which removes its packs and their connected agents, D-061). Under the license, the right to use the platform’s materials ends by itself on a breach (its section 11). An attempt counts, and so does helping or hiding one (Section 2.4). Coming back under another account or organization is a further violation (Section 2.2).</li>
+<li><strong>Evidence:</strong> Reviews use the platform’s own records: receipts, the workspace’s audit chain, release signatures and approvals, and traces. These records are never altered or deleted to settle a case, and they are kept until the case is closed. A reviewer reads only what the case needs, and a review is never a reason to monitor people more widely.</li>
+<li><strong>Reporting and remedy:</strong> Where required, report to authorities or affected parties. Where a violation affected people, the outcome is corrected for them as far as it can be.</li>
+<li><strong>Edge cases:</strong> Handled through documented review, with decisions recorded. A decision that changes this principle is recorded in DECISIONS.md.</li>
+<li><strong>Changing this principle:</strong> Only a person changes it, through an entry in DECISIONS.md (AGENTS.md Rule 8). An agent may draft a change and never decides one. A change that relaxes the principle says so in its entry. No change excuses a violation that came before it.</li>
+</ol>
+<hr>
+<h2 id="7-industry-applications">7. Industry Applications</h2>
+<p>Industry rules add to Sections 1 to 6 and never relax them. Where an activity is regulated, applicable law and regulatory requirements prevail wherever they are stricter; where this principle is stricter, it still applies (Section 3, rule 4). All use cases in this section are <strong>higher-risk</strong>. Before enablement, each requires written approval from the governance function (Section 4, “What a written approval is”), a named accountable owner, and a completed privacy, fairness, security, and harm assessment. Each is re-reviewed at least annually and on any material change.</p>
+<p>How to read the tables:</p>
+<ul>
+<li><strong>Included is a closed list, Excluded is not.</strong> In a segment, a use that is not in the Included column stays off until it is approved under Section 4. The Excluded column gives examples.</li>
+<li><strong>“Human review” and “clinician review”</strong> mean human oversight as Section 1 defines it, by a person qualified for that decision.</li>
+<li><strong>An industry without a section is not exempt.</strong> A higher-risk use in any other industry, or on Enterprise Core alone, needs the same approval (Section 10, question 4).</li>
+</ul>
+<p>These are the industries the platform ships packs for: each has an industry core pack, and an organization sees an industry’s packs only once the platform operator enables the industry for it and an admin grants it to the person (industry access). Enabling an industry on the platform is not approval of a use case; the use case still needs this section’s approval.</p>
+<p><strong>Commercial functions are out of scope in every industry</strong>, with no compliance-only exception. This covers sales, promotion, marketing, targeting, upselling, conversion optimization, and pricing or revenue optimization. Governed <strong>reporting and analysis</strong> on commercial terms (what a revenue, churn or claim figure means, and what it is) is analysis, not a commercial function, and stays included, as long as it is not used to target, persuade or price for people (D-150). The test is what the output is and where it goes: a figure about the business is analysis; a list, score or segment of identifiable people or customer accounts, handed to whoever sells to them or prices for them, is a commercial function (Section 1, “Where the line falls”).</p>
+<h3 id="71-healthcare-providers--payers--digital-health">7.1 Healthcare: Providers · Payers · Digital health</h3>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Included</th>
+<th>Excluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Providers</strong></td>
+<td>Care pathway and guideline traceability, terminology mapping, clinician-reviewed decision support</td>
+<td>Diagnosis or treatment decisions without clinician review; patient profiling to upsell services; unauthorized access to patient records</td>
+</tr>
+<tr>
+<td><strong>Payers</strong></td>
+<td>Coverage and policy rule transparency, claims policy traceability, fraud detection with human review, plain-language benefit explanation</td>
+<td>Automated claim or prior-authorization denial without human review and appeal; risk selection or pricing that discriminates by health status or protected traits</td>
+</tr>
+<tr>
+<td><strong>Digital health</strong></td>
+<td>Consent-aware data mapping, interoperability, evidence-linked content</td>
+<td>Selling or sharing health data for advertising; inferring sensitive conditions without consent; manipulative engagement design; unvalidated health claims</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key safeguard:</strong> Clinician in the loop, consent, and minimum-necessary access.</p>
+<h3 id="72-hospital-systems-clinical--operations--revenue-cycle">7.2 Hospital Systems: Clinical · Operations · Revenue cycle</h3>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Included</th>
+<th>Excluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Clinical</strong></td>
+<td>Protocol and order-set knowledge, care coordination, quality and safety reporting</td>
+<td>Unsupervised clinical decisions; altering or backdating clinical records; triage that varies by ability to pay or protected traits</td>
+</tr>
+<tr>
+<td><strong>Operations</strong></td>
+<td>Capacity, throughput, supply, and staffing planning</td>
+<td>Staffing or scheduling that compromises safe care or breaches labor rules; staff surveillance beyond policy and notice; scoring or disciplining individual staff from operational data</td>
+</tr>
+<tr>
+<td><strong>Revenue cycle</strong></td>
+<td>Coding and billing rule traceability, claim accuracy, denial analysis, compliance audit</td>
+<td>Upcoding, unbundling, or billing for services not rendered; coding optimized to inflate payment; collections that target or pressure vulnerable patients</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key safeguard:</strong> Records are immutable and every coding or billing output traces to a rule.</p>
+<h3 id="73-airlines-flight-ops--mro--commercial--customer-service">7.3 Airlines: Flight ops · MRO · Commercial · Customer service</h3>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Included</th>
+<th>Excluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Flight ops</strong></td>
+<td>Procedure and manual knowledge, crew and schedule rule traceability, disruption analysis</td>
+<td>Bypassing safety procedures; safety-critical decisions without qualified human authority; manipulating duty-time or rest records</td>
+</tr>
+<tr>
+<td><strong>MRO</strong></td>
+<td>Maintenance manual and task card knowledge, parts and airworthiness record traceability, defect trend analysis</td>
+<td>Falsifying or backdating maintenance records; releasing aircraft to service on unverified data; masking unapproved or suspect parts</td>
+</tr>
+<tr>
+<td><strong>Commercial</strong></td>
+<td>None. Out of scope</td>
+<td>All commercial functions, including sales, marketing, loyalty targeting, upselling, conversion optimization, and pricing or revenue optimization; deceptive pricing or hidden fees; exploiting passengers in emergencies; collusive pricing or competitor information exchange</td>
+</tr>
+<tr>
+<td><strong>Customer service</strong></td>
+<td>Policy-grounded answers on passenger rights, compensation, and rebooking; case traceability</td>
+<td>Misstating passenger rights; deflecting valid claims; undisclosed bots posing as humans; differential treatment by protected traits</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key safeguard:</strong> Safety and airworthiness decisions stay with qualified, accountable people.</p>
+<h3 id="74-life-sciences-research--clinical-development--regulatory-affairs">7.4 Life Sciences: Research · Clinical development · Regulatory affairs</h3>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Included</th>
+<th>Excluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Research</strong></td>
+<td>Literature and ontology integration, hypothesis support, data provenance, reproducibility</td>
+<td>Fabricating or selectively reporting data; designing or enhancing harmful biological agents; unauthorized use of patient or participant data</td>
+</tr>
+<tr>
+<td><strong>Clinical development</strong></td>
+<td>Protocol knowledge, trial data standardization, site and safety signal review</td>
+<td>Manipulating data or endpoints; concealing adverse events; re-identifying participants; recruitment that exploits vulnerable people or bypasses consent</td>
+</tr>
+<tr>
+<td><strong>Regulatory affairs</strong></td>
+<td>Submission content traceability, requirement mapping, change impact analysis</td>
+<td>Misleading or incomplete submissions; evading regulatory requirements; falsified or backdated records</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key safeguard:</strong> Full data lineage and human sign-off on scientific and regulatory conclusions.</p>
+<h3 id="75-pharma-manufacturing--commercial--safety--medical-affairs">7.5 Pharma: Manufacturing · Commercial · Safety · Medical affairs</h3>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Included</th>
+<th>Excluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Manufacturing</strong></td>
+<td>Process and quality knowledge, batch record traceability, deviation and corrective-action analysis, supply continuity</td>
+<td>Altering batch or quality records; bypassing quality release; masking deviations; enabling counterfeit or diversion</td>
+</tr>
+<tr>
+<td><strong>Commercial</strong></td>
+<td>None. Out of scope</td>
+<td>All commercial functions, including promotion, prescriber or patient targeting, sales enablement, and conversion optimization; off-label or unsubstantiated claims; inducements</td>
+</tr>
+<tr>
+<td><strong>Safety</strong></td>
+<td>Adverse event intake, signal detection support, case traceability, human-reviewed assessment</td>
+<td>Suppressing, delaying, or downgrading adverse event reports; automated causality or seriousness decisions without qualified human review</td>
+</tr>
+<tr>
+<td><strong>Medical affairs</strong></td>
+<td>Evidence synthesis, medical information grounded in approved sources, scientific communication governance</td>
+<td>Disguised promotion; selective evidence presentation; undisclosed authorship or sponsorship</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key safeguard:</strong> Safety and quality decisions are made by qualified people, with an unalterable audit trail.</p>
+<h3 id="76-bfsi-banking--financial-services--insurance">7.6 BFSI: Banking · Financial services · Insurance</h3>
+<table>
+<thead>
+<tr>
+<th>Segment</th>
+<th>Included</th>
+<th>Excluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Banking</strong></td>
+<td>Product and credit policy traceability, regulatory mapping, explainable risk analysis, compliance monitoring</td>
+<td>Discriminatory credit decisions; automated adverse credit decisions without explanation and appeal; predatory lending targeting</td>
+</tr>
+<tr>
+<td><strong>Financial services</strong></td>
+<td>Suitability and advisory rule traceability, market surveillance for compliance, AML and KYC support with human review</td>
+<td>Market manipulation, insider trading, front-running; mis-selling or unsuitable recommendations; money laundering or sanctions evasion; unauthorized customer profiling</td>
+</tr>
+<tr>
+<td><strong>Insurance</strong></td>
+<td>Policy wording and coverage knowledge, underwriting guideline traceability, consistent claims handling, fraud detection with human review</td>
+<td>Unfair discrimination in pricing or underwriting; automated claim denial without human review and appeal; claim-delay tactics; misrepresenting coverage</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key safeguard:</strong> Explainable, appealable decisions with human review of adverse outcomes.</p>
+</main><footer><p><a href="/license/">License under review</a> · <a href="/security/">Security and misuse</a> · <a href="/principles/usage/">Usage principle</a></p><p>No cookies, analytics or sign-up forms. <a href="https://www.openagistack.com/">openagistack.com</a> · <a href="https://www.dramitpurifoundation.org/">Dr. Amit Puri Foundation</a></p></footer></body></html>
