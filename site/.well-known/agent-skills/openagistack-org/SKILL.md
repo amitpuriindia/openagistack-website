@@ -5,7 +5,9 @@ description: Query Open AGI Stack Community Edition blueprints for Semantics, Se
 
 # Open AGI Stack Community Edition (`openagistack.org`) Skill
 
-Use this skill when a user or agent needs authoritative details from **Open AGI Stack Community Edition** (`https://openagistack.org/`).
+## When to use
+
+Use this skill when a user or agent needs authoritative details from **Open AGI Stack Community Edition** (`https://openagistack.org/`) on Semantics, SenseGraph, starter packs, claim receipts, or Human Agency governance.
 
 ## Available Machine-Readable Endpoints
 1. **Markdown Content Negotiation**: Send `Accept: text/markdown` to `/`, `/architecture/`, `/semantics/`, `/sensegraph/`, `/human-agency/`, `/principles/`, `/principles/usage/`, `/license/`, `/security/`, `/terms/`, or `/privacy/`.

@@ -3,23 +3,116 @@
   "info": {
     "title": "Open AGI Stack Community Edition Read-Only API",
     "version": "1.0.0",
-    "description": "Read-only endpoints for Semantics, SenseGraph, starter packs, and governance on openagistack.org.",
+    "description": "Read-only endpoints for Semantics, SenseGraph, starter packs, and governance on openagistack.org. Versioning policy: versioned under v1 (X-API-Version: v1); deprecation notices are announced at least 6 months in advance with Sunset and Deprecation headers.",
     "contact": {
       "name": "Open AGI Stack",
       "url": "https://openagistack.org/security/",
       "email": "openagistack@gmail.com"
+    },
+    "x-api-versioning-policy": {
+      "current_version": "v1",
+      "supported_versions": ["v1"],
+      "header": "X-API-Version",
+      "deprecation_policy": "6-month advance notice via Sunset header before breaking changes."
     }
   },
   "servers": [{ "url": "https://openagistack.org", "description": "Production site" }],
+  "components": {
+    "parameters": {
+      "ApiVersion": {
+        "name": "X-API-Version",
+        "in": "header",
+        "required": false,
+        "schema": { "type": "string", "default": "v1", "enum": ["v1"] },
+        "description": "Optional API version selector (defaults to v1)."
+      }
+    },
+    "schemas": {
+      "ProblemDetails": {
+        "type": "object",
+        "required": ["type", "title", "status", "code", "detail"],
+        "properties": {
+          "type": { "type": "string", "format": "uri" },
+          "title": { "type": "string" },
+          "status": { "type": "integer" },
+          "code": { "type": "string" },
+          "detail": { "type": "string" },
+          "resolution": { "type": "string" }
+        }
+      },
+      "HealthStatus": {
+        "type": "object",
+        "required": ["status", "service", "version"],
+        "properties": {
+          "status": { "type": "string", "example": "pass" },
+          "service": { "type": "string", "example": "openagistack.org" },
+          "version": { "type": "string", "example": "1.0.0" }
+        }
+      },
+      "ProductsOverview": {
+        "type": "object",
+        "properties": {
+          "site": { "type": "string" },
+          "products": { "type": "array", "items": { "type": "object" } },
+          "starterPacks": { "type": "array", "items": { "type": "object" } }
+        }
+      },
+      "ClaimsList": {
+        "type": "object",
+        "properties": {
+          "claims": { "type": "array", "items": { "type": "object" } }
+        }
+      }
+    },
+    "responses": {
+      "BadRequest": { "description": "Invalid request", "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } } },
+      "NotFound": { "description": "Resource not found", "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } } },
+      "RateLimited": { "description": "Rate limit exceeded", "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } } },
+      "ServerError": { "description": "Internal server error", "content": { "application/problem+json": { "schema": { "$ref": "#/components/schemas/ProblemDetails" } } } }
+    }
+  },
   "paths": {
     "/api/products.json": {
-      "get": { "operationId": "getProductsOverview", "summary": "Retrieve Semantics, SenseGraph, starter packs, and infra metadata", "responses": { "200": { "description": "Products JSON" } } }
+      "get": {
+        "operationId": "getProductsOverview",
+        "summary": "Retrieve Semantics, SenseGraph, starter packs, and infra metadata",
+        "parameters": [{ "$ref": "#/components/parameters/ApiVersion" }],
+        "responses": {
+          "200": { "description": "Products JSON", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ProductsOverview" } } } },
+          "400": { "$ref": "#/components/responses/BadRequest" },
+          "404": { "$ref": "#/components/responses/NotFound" },
+          "429": { "$ref": "#/components/responses/RateLimited" },
+          "500": { "$ref": "#/components/responses/ServerError" }
+        }
+      }
     },
     "/api/claims.json": {
-      "get": { "operationId": "listClaimReceipts", "summary": "Retrieve governance policy and claim receipt page links", "responses": { "200": { "description": "Claims JSON" } } }
+      "get": {
+        "operationId": "listClaimReceipts",
+        "summary": "Retrieve governance policy and claim receipt page links",
+        "parameters": [{ "$ref": "#/components/parameters/ApiVersion" }],
+        "responses": {
+          "200": { "description": "Claims JSON", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ClaimsList" } } } },
+          "400": { "$ref": "#/components/responses/BadRequest" },
+          "404": { "$ref": "#/components/responses/NotFound" },
+          "429": { "$ref": "#/components/responses/RateLimited" },
+          "500": { "$ref": "#/components/responses/ServerError" }
+        }
+      }
     },
     "/api/health.json": {
-      "get": { "operationId": "getHealth", "summary": "Check API availability", "responses": { "200": { "description": "Health JSON" } } }
+      "get": {
+        "operationId": "getHealth",
+        "summary": "Check API availability",
+        "parameters": [{ "$ref": "#/components/parameters/ApiVersion" }],
+        "responses": {
+          "200": { "description": "Health JSON", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/HealthStatus" } } } },
+          "400": { "$ref": "#/components/responses/BadRequest" },
+          "404": { "$ref": "#/components/responses/NotFound" },
+          "429": { "$ref": "#/components/responses/RateLimited" },
+          "500": { "$ref": "#/components/responses/ServerError" }
+        }
+      }
     }
   }
 }
