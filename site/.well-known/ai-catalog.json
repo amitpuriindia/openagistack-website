@@ -1,0 +1,76 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Open AGI Stack — Community Edition",
+    "url": "https://openagistack.org/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:openagistack.org:community:mcp",
+      "displayName": "Open AGI Stack Community Edition MCP Server",
+      "description": "Streamable HTTP MCP server exposing Semantics & SenseGraph architecture, dated claim receipts, and governance policy.",
+      "type": "application/mcp-server-card+json",
+      "url": "https://openagistack.org/mcp/server-card",
+      "representativeQueries": [
+        "Explain Open AGI Stack Semantics four planes and nested SenseGraph",
+        "Check dated status receipts for SenseGraph stages",
+        "What is the Open AGI Stack binding usage principle?"
+      ]
+    },
+    {
+      "identifier": "urn:air:openagistack.org:community:a2a",
+      "displayName": "Open AGI Stack Community Edition A2A Agent",
+      "description": "Agent-to-Agent (A2A) JSON-RPC interface for querying Semantics, SenseGraph, and governance.",
+      "type": "application/json",
+      "url": "https://openagistack.org/.well-known/agent-card.json",
+      "representativeQueries": [
+        "What are the 7 ontology starter packs in Open AGI Stack?",
+        "How does Open AGI Stack separate Human Agency from AI?"
+      ]
+    },
+    {
+      "identifier": "urn:air:openagistack.org:community:api-catalog",
+      "displayName": "Open AGI Stack Community API Catalog (RFC 9727)",
+      "description": "RFC 9727 linkset catalog linking OpenAPI spec, agent docs, MCP card, and health endpoint.",
+      "type": "application/linkset+json",
+      "url": "https://openagistack.org/.well-known/api-catalog",
+      "representativeQueries": [
+        "Discover API endpoints on openagistack.org",
+        "Find OpenAPI specification and health check URL"
+      ]
+    },
+    {
+      "identifier": "urn:air:openagistack.org:community:openapi",
+      "displayName": "Open AGI Stack Community OpenAPI 3.1 Spec",
+      "description": "OpenAPI 3.1 specification for read-only Community Edition JSON endpoints.",
+      "type": "application/openapi+json",
+      "url": "https://openagistack.org/openapi.json",
+      "representativeQueries": [
+        "Retrieve OpenAPI schema for /api/products.json and /api/claims.json",
+        "Inspect Community Edition JSON response shapes"
+      ]
+    },
+    {
+      "identifier": "urn:air:openagistack.org:community:agent-skills",
+      "displayName": "Open AGI Stack Community Agent Skills Index",
+      "description": "RFC v0.2.0 agent skills index providing SHA-256 verified SKILL.md instructions.",
+      "type": "application/json",
+      "url": "https://openagistack.org/.well-known/agent-skills/index.json",
+      "representativeQueries": [
+        "Fetch SKILL.md instructions for openagistack.org",
+        "Verify SHA-256 digest of Open AGI Stack Community skill"
+      ]
+    },
+    {
+      "identifier": "urn:air:openagistack.org:community:llms-txt",
+      "displayName": "Open AGI Stack Community LLMs Guide",
+      "description": "Concise Markdown summary and endpoint index for openagistack.org.",
+      "type": "text/markdown",
+      "url": "https://openagistack.org/llms.txt",
+      "representativeQueries": [
+        "Summarize Open AGI Stack Community Edition",
+        "Find Markdown routes on openagistack.org"
+      ]
+    }
+  ]
+}

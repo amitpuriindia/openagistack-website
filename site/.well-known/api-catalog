@@ -1,0 +1,28 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://openagistack.org/api/",
+      "service-desc": [
+        { "href": "https://openagistack.org/openapi.json", "type": "application/openapi+json" }
+      ],
+      "service-doc": [
+        { "href": "https://openagistack.org/agent-instructions.md", "type": "text/markdown" }
+      ],
+      "status": [
+        { "href": "https://openagistack.org/api/health.json", "type": "application/json" }
+      ]
+    },
+    {
+      "anchor": "https://openagistack.org/mcp",
+      "service-desc": [
+        { "href": "https://openagistack.org/mcp/server-card", "type": "application/mcp-server-card+json" }
+      ],
+      "service-doc": [
+        { "href": "https://openagistack.org/agent-instructions.md", "type": "text/markdown" }
+      ],
+      "status": [
+        { "href": "https://openagistack.org/api/health.json", "type": "application/json" }
+      ]
+    }
+  ]
+}

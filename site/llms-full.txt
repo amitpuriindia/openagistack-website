@@ -1,0 +1,33 @@
+# Open AGI Stack Community Edition (`openagistack.org`) — Full Context
+
+> Canonical Community Edition: https://openagistack.org/ · Platform Portal: https://openagistack.com/ · Founder: Dr. Amit Puri (`https://www.amitpuri.com/`)
+
+## Two Products, One Codebase
+1. **Open AGI Stack Semantics** (`/semantics/`): The end-to-end semantic intelligence layer operating across four planes:
+   - **Meaning Plane** (*Slow, Governed*): Canonical business semantics, OWL/SKOS vocabulary, TBox reasoning, versioned pack releases.
+   - **Facts Plane** (*Fast, Validated*): Operational ingestion mapped to ABox assertions, SHACL validation gates, quarantine isolation.
+   - **Policy Plane** (*Security & Audit*): RBAC/ABAC access control, semantic labels, real-time action logging, tamper-evident PROV-O receipts.
+   - **Agent Plane** (*Grounding & Execution*): Runtime concept resolution, context brokering, plan checks, and SenseGraph grounding.
+2. **Open AGI Stack SenseGraph** (`/sensegraph/`): The 6-stage query-to-understanding engine nested inside the Agent Plane:
+   1. Normalize
+   2. Concept Resolution (persistent URIs)
+   3. Confidence Policy (tri-state guardrails: auto-resolve, assume, or ask)
+   4. Bounded Expansion (1–2 hops)
+   5. Scoped Retrieval (graph narrows, vectors rank)
+   6. Context Packaging (token-budgeted citations + PROV-O receipt)
+
+## 7 Ontology Starter Packs (Turtle `.ttl` & RDF/XML `.rdf`)
+- Enterprise Core
+- Healthcare Core
+- Hospital Systems Core
+- Airlines Core
+- Life Sciences Core
+- Pharma Core
+- BFSI Core
+
+## 13-Port Infrastructure & T0–T4 Landing-Zone Tiers
+- **Ports**: Services, Jobs, Item Store, Object Store, Vector Index, Queue, Secrets, Keys, Workload Identity, Edge, Image Registry, Model Gateway, Graph Store (SPARQL).
+- **Tiers**: T0 Serverless Shared, T1 Silo Cell, T2 Kubernetes, T3 Dedicated Account, T4 Sovereign / Air-Gapped.
+
+## Binding Usage Principle
+"Semantic Intelligence provides a trusted, explainable knowledge foundation for accountable human decisions. It is not for sales, promotion, manipulation, discrimination, surveillance abuse, cyber attack, deception, or harm."

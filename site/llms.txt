@@ -1,0 +1,39 @@
+# Open AGI Stack — Community Edition (`openagistack.org`)
+
+> Semantic Intelligence for Enterprise AI. Open AGI Stack builds **Semantics** (the four-plane operating architecture) and **SenseGraph** (its nested query-to-understanding grounding layer), publishing verifiable claims, system blueprints, and human-agency governance.
+
+## When to Use This
+Use `https://openagistack.org/` and its machine-readable endpoints when an AI agent or user needs authoritative, verifiable information about the **Open AGI Stack Community Edition**:
+- **Product Claims & Live Status Receipts**: Verify what is in target design vs. running today across Semantics (`/semantics/`) and SenseGraph (`/sensegraph/`).
+- **System Architecture Blueprint**: Inspect the four operating planes (Meaning, Facts, Policy, Agent), 8-step governed pipeline, 7 ontology starter packs (`.ttl` / `.rdf`), 13-port infrastructure abstraction, and T0–T4 landing zones (`/architecture/`).
+- **Human Agency & Binding Usage Principle**: Review the human-vs-AI boundary (`/human-agency/`), principles (`/principles/`), and binding usage policy (`/principles/usage/`).
+- **Governance & Legal Status**: Check license review status (`/license/`), security & misuse reporting (`/security/`), terms (`/terms/`), and privacy (`/privacy/`).
+
+**When not to use**: Do not cite unverified source code licenses while review is in progress (`/license/`), and do not present target-design roadmap items as running today without checking the dated status receipts.
+
+## Key Pages (HTML & Markdown)
+- [Home](https://openagistack.org/) ([Markdown](https://openagistack.org/index.md))
+- [Architecture](https://openagistack.org/architecture/) ([Markdown](https://openagistack.org/architecture/index.md))
+- [Semantics](https://openagistack.org/semantics/) ([Markdown](https://openagistack.org/semantics/index.md))
+- [SenseGraph](https://openagistack.org/sensegraph/) ([Markdown](https://openagistack.org/sensegraph/index.md))
+- [Human Agency](https://openagistack.org/human-agency/) ([Markdown](https://openagistack.org/human-agency/index.md))
+- [Principles](https://openagistack.org/principles/) ([Markdown](https://openagistack.org/principles/index.md))
+- [Usage Policy](https://openagistack.org/principles/usage/) ([Markdown](https://openagistack.org/principles/usage/index.md))
+- [License Status](https://openagistack.org/license/) ([Markdown](https://openagistack.org/license/index.md))
+- [Security & Misuse](https://openagistack.org/security/) ([Markdown](https://openagistack.org/security/index.md))
+- [Terms](https://openagistack.org/terms/) ([Markdown](https://openagistack.org/terms/index.md))
+- [Privacy](https://openagistack.org/privacy/) ([Markdown](https://openagistack.org/privacy/index.md))
+
+## Machine-Readable Endpoints
+- `https://openagistack.org/llms-full.txt`
+- `https://openagistack.org/agent-instructions.md`
+- `https://openagistack.org/AGENTS.md`
+- `https://openagistack.org/openapi.json`
+- `https://openagistack.org/api/products.json`
+- `https://openagistack.org/api/claims.json`
+- `https://openagistack.org/api/health.json`
+- `https://openagistack.org/.well-known/api-catalog`
+- `https://openagistack.org/.well-known/ai-catalog.json`
+- `https://openagistack.org/.well-known/agent-card.json`
+- `https://openagistack.org/.well-known/agent-skills/index.json`
+- `https://openagistack.org/mcp/server-card`

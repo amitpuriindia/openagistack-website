@@ -1,0 +1,22 @@
+{
+  "edition": "Community Edition",
+  "url": "https://openagistack.org/",
+  "platform_url": "https://openagistack.com/",
+  "products": [
+    {
+      "id": "semantics",
+      "name": "Open AGI Stack Semantics",
+      "url": "https://openagistack.org/semantics/",
+      "planes": ["Meaning Plane", "Facts Plane", "Policy Plane", "Agent Plane"]
+    },
+    {
+      "id": "sensegraph",
+      "name": "Open AGI Stack SenseGraph",
+      "url": "https://openagistack.org/sensegraph/",
+      "stages": ["Normalize", "Resolve concepts", "Apply confidence policy", "Expand within bounds", "Retrieve within scope", "Package context"]
+    }
+  ],
+  "starter_packs": ["Enterprise Core", "Healthcare Core", "Hospital Systems Core", "Airlines Core", "Life Sciences Core", "Pharma Core", "BFSI Core"],
+  "infra_ports": 13,
+  "landing_tiers": ["T0", "T1", "T2", "T3", "T4"]
+}

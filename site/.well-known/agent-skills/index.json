@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "openagistack-org",
+      "type": "skill-md",
+      "description": "Query Open AGI Stack Community Edition blueprints for Semantics, SenseGraph, dated claim receipts, 7 ontology starter packs, and Human Agency governance.",
+      "url": "/.well-known/agent-skills/openagistack-org/SKILL.md",
+      "digest": "sha256:e704cc30480ffa0d0fad2747dc20222e425af58a328a399bb206dc053af03aef"
+    }
+  ]
+}

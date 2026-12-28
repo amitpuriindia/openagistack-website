@@ -1,0 +1,11 @@
+{
+  "usage_principle": "Semantic Intelligence provides a trusted, explainable knowledge foundation for accountable human decisions. It is not for sales, promotion, manipulation, discrimination, surveillance abuse, cyber attack, deception, or harm.",
+  "pages": {
+    "semantics_receipts": "https://openagistack.org/semantics/",
+    "sensegraph_receipts": "https://openagistack.org/sensegraph/",
+    "human_agency": "https://openagistack.org/human-agency/",
+    "usage_policy": "https://openagistack.org/principles/usage/",
+    "license": "https://openagistack.org/license/",
+    "security": "https://openagistack.org/security/"
+  }
+}

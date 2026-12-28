@@ -1,0 +1,47 @@
+{
+  "name": "Open AGI Stack Community Edition Agent",
+  "description": "Verifiable claims, four-plane Semantics & six-stage SenseGraph blueprints, 7 starter packs, and Human Agency governance.",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    {
+      "url": "https://openagistack.org/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "Open AGI Stack",
+    "url": "https://openagistack.org/"
+  },
+  "documentationUrl": "https://openagistack.org/agent-instructions.md",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extendedAgentCard": false
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/plain", "application/json"],
+  "skills": [
+    {
+      "id": "get-products-overview",
+      "name": "Semantics & SenseGraph Overview",
+      "description": "Retrieve 4-plane Semantics architecture, 6-stage SenseGraph pipeline, 7 starter packs, and 13-port infra.",
+      "tags": ["semantics", "sensegraph", "architecture", "starter-packs"],
+      "examples": ["Explain Open AGI Stack Semantics four planes and SenseGraph"]
+    },
+    {
+      "id": "list-claim-receipts",
+      "name": "List Dated Claim Receipts",
+      "description": "Inspect verifiable status receipts distinguishing target design from currently running behavior.",
+      "tags": ["claims", "receipts", "verification"],
+      "examples": ["Which SenseGraph stages are running today?"]
+    },
+    {
+      "id": "get-governance-links",
+      "name": "Human Agency & Binding Usage Principle",
+      "description": "Retrieve Human Agency principles, binding usage policy, license review status, and security reporting.",
+      "tags": ["governance", "human-agency", "usage-policy"],
+      "examples": ["What is the binding usage principle of Open AGI Stack?"]
+    }
+  ]
+}

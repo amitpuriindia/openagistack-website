@@ -1,0 +1,25 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Open AGI Stack Community Edition Read-Only API",
+    "version": "1.0.0",
+    "description": "Read-only endpoints for Semantics, SenseGraph, starter packs, and governance on openagistack.org.",
+    "contact": {
+      "name": "Open AGI Stack",
+      "url": "https://openagistack.org/security/",
+      "email": "openagistack@gmail.com"
+    }
+  },
+  "servers": [{ "url": "https://openagistack.org", "description": "Production site" }],
+  "paths": {
+    "/api/products.json": {
+      "get": { "operationId": "getProductsOverview", "summary": "Retrieve Semantics, SenseGraph, starter packs, and infra metadata", "responses": { "200": { "description": "Products JSON" } } }
+    },
+    "/api/claims.json": {
+      "get": { "operationId": "listClaimReceipts", "summary": "Retrieve governance policy and claim receipt page links", "responses": { "200": { "description": "Claims JSON" } } }
+    },
+    "/api/health.json": {
+      "get": { "operationId": "getHealth", "summary": "Check API availability", "responses": { "200": { "description": "Health JSON" } } }
+    }
+  }
+}
